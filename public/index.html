@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>SamiTel</title>
+    <script>
+        if (localStorage.getItem("dark-mode") === "true") {
+            document.documentElement.classList.add("dark-mode");
+        }
+    </script>
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body>
+    <div class="title">
+        <button class="btn" id="btnScroll">📥</button>
+        <button class="btn" id="btnDark">🌙 Dark Mode</button>
+        <h3>SamiTel</h3>
+    </div>
+
+    <div class="row">
+        <input class="input" id="username" placeholder="Public channel (e.g. @somechannel)" />
+        <button class="btn" id="btnJoin">Join</button>
+    </div>
+
+    <div class="helper" id="status"></div>
+    <div class="container" id="channelsBox"></div>
+    <div class="container" id="main" style="margin-bottom: 20px;"></div>
+
+    <script src="/app.js"></script>
+</body>
+
+</html>

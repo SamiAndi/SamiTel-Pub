@@ -1,0 +1,265 @@
+/* Font */
+@font-face {
+    font-family: "IRANSans";
+    src: url("./IRANSans.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: IRANSans, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+}
+
+a,
+a:focus,
+a:active {
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0.15) !important;
+    -webkit-touch-callout: default !important;
+}
+
+body {
+    background: #f0f4f8;
+    transition: background 0.2s, color 0.2s;
+}
+
+/* Title */
+.title {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.title h3 {
+    color: #1d69e4;
+    display: inline;
+    margin: 7px;
+}
+
+/* Layout */
+.container,
+.row,
+.helper {
+    max-width: 600px;
+    padding: 0 14px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.container {
+    margin-top: 20px;
+}
+
+.row {
+    margin-top: 12px;
+    display: flex;
+    gap: 10px;
+}
+
+.helper {
+    margin-top: 10px;
+    color: #567;
+    font-size: 0.9rem;
+}
+
+.helper:empty {
+    display: none;
+}
+
+/* Box */
+.box {
+    position: relative;
+    background: #fff;
+    border-radius: 18px;
+    margin-top: 20px;
+    padding: 17px 17px 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.09);
+    transition: 0.1s;
+}
+
+.box:hover {
+    background: #f9fcff;
+}
+
+/* Content */
+.content {
+    white-space: pre-line;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+.msgText {
+    white-space: pre-wrap;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+    unicode-bidi: plaintext;
+}
+
+/* Meta */
+.time {
+    margin-top: 15px;
+    color: #777;
+    font-size: 0.75rem;
+    text-align: center;
+}
+
+/* Badges */
+.badges {
+    margin-top: 10px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.badge {
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    border: 1px solid #d9e2ec;
+    background: #f7fafc;
+}
+
+.badge:not(a) {
+    color: #3b4a5a;
+}
+
+/* Controls */
+.btn {
+    padding: 6px 12px;
+    border-radius: 10px;
+    border: none;
+    background: #1d69e4;
+    color: #fff;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.input {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: 1px solid #d9e2ec;
+    outline: none;
+}
+
+/* Channels nesting */
+#channelsBox .box {
+    margin-top: 14px;
+}
+
+#channelsBox .box .box {
+    box-shadow: none;
+    border: 1px solid #e6edf5;
+}
+
+/* Joined channel chips */
+.chipsWrap {
+    font-size: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 10px;
+    border-radius: 999px;
+    border: 1px solid #d9e2ec;
+    background: #f7fafc;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.05s, background 0.15s;
+}
+
+.chip.active {
+    background: rgba(29, 105, 228, 0.12);
+    border-color: rgba(29, 105, 228, 0.35);
+}
+
+.chipName {
+    font-weight: 600;
+    color: #2a3a4a;
+}
+
+.chipX {
+    color: #e24b4b;
+    font-weight: 800;
+    line-height: 1;
+    padding: 3px;
+    padding-bottom: 1px;
+    border-radius: 999px;
+}
+
+.chipX:hover {
+    background: rgba(226, 75, 75, 0.12);
+}
+
+/* Dark mode overrides */
+.dark-mode body {
+    background: #181c20;
+    color: #f1f1f1;
+}
+
+.dark-mode .box {
+    background: #23272c;
+    color: #f1f1f1;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+
+.dark-mode .box:hover {
+    background: #23272c;
+}
+
+.dark-mode h3,
+.dark-mode a {
+    color: #7abaff !important;
+}
+
+.dark-mode .btn {
+    background: #444;
+}
+
+.dark-mode .input {
+    background: #23272c;
+    color: #f1f1f1;
+    border-color: #3a4048;
+}
+
+.dark-mode .badge {
+    border-color: #3a4048;
+    background: #1f2328;
+    color: #cfe3ff;
+}
+
+.dark-mode #channelsBox .box .box {
+    border-color: #3a4048;
+}
+
+.dark-mode .chip {
+    background: #1f2328;
+    border-color: #3a4048;
+}
+
+.dark-mode .chipName {
+    color: #eaf3ff;
+}
+
+.dark-mode .chip.active {
+    background: rgba(122, 186, 255, 0.16);
+    border-color: rgba(122, 186, 255, 0.35);
+}
